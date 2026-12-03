@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        mod-version: ['v1.2', 'v1.3', 'v1.4', 'v1.5', 'v1.6']
+        mod-version: ['v1.2', 'v1.3', 'v1.4', 'v1.5', 'v1.6', 'v1.7']
 
     steps:
       - uses: actions/checkout@v4.2.2
@@ -16,7 +16,7 @@ jobs:
       - name: Setup .NET Core SDK
         uses: actions/setup-dotnet@v4.3.1
         with:
-          dotnet-version: 8.x
+          dotnet-version: 10.x
 
       - name: Install dependencies
         run: dotnet restore ./Source/InGameWiki/InGameWiki.csproj

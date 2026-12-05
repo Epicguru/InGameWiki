@@ -365,3 +365,6 @@ LastLaunchedVersion.txt
 Executables/
 
 Assemblies/
+# RimWorld 1.7 generated asset packs
+Assets.zip
+Assets.zip.*
